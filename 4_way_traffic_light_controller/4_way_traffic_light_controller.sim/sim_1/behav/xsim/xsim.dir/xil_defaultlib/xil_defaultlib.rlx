@@ -1,0 +1,7 @@
+0.7
+2020.2
+Nov 14 2025
+19:37:27
+D:/FPGA Projects/4_way_traffic_light_controller/4_way_traffic_light_controller/4_way_traffic_light_controller.sim/sim_1/behav/xsim/glbl.v,1756381829,verilog,,,,glbl,,,,,,,,
+D:/FPGA Projects/4_way_traffic_light_controller/4_way_traffic_light_controller/tlc.v,1793967900,verilog,,D:/FPGA Projects/4_way_traffic_light_controller/4_way_traffic_light_controller/tlc_tb.v,,traffic_controller,,,C:/AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,
+D:/FPGA Projects/4_way_traffic_light_controller/4_way_traffic_light_controller/tlc_tb.v,1793967960,verilog,,,,traffic_controller_tb,,,C:/AMDDesignTools/2025.2/Vivado/data/rsb/busdef,,,,,

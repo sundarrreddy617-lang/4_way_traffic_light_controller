@@ -1,0 +1,8 @@
+Time resolution is 1 ps
+Time=0 N=001 S=001 E=100 W=100
+Time=105000 N=010 S=010 E=100 W=100
+Time=205000 N=100 S=100 E=001 W=001
+Time=305000 N=100 S=100 E=010 W=010
+Time=405000 N=001 S=001 E=100 W=100
+Time=505000 N=010 S=010 E=100 W=100
+$finish called at time : 510 ns : File "D:/FPGA Projects/4_way_traffic_light_controller/4_way_traffic_light_controller/tlc_tb.v" Line 33
